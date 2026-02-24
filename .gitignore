@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Remotion
+out/
+dist/
+
+# Build
+build/
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Cursor IDE
+.cursor/
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Local
+Local/
+
+# Misc
+.thumbs.db
